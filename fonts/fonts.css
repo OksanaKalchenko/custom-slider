@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Poppins";
+  src: url(./Poppins-Medium.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url(./Poppins-Bold.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+}
